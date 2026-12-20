@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumière Salon | Sample Website Concept</title>
+<style>
+:root{--ink:#29251f;--gold:#b58b52;--cream:#f7f2ea;--muted:#756e64}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:#fff}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 7%;border-bottom:1px solid #eee}
+.logo{font-size:23px;letter-spacing:3px}.logo span{color:var(--gold)}
+nav a{color:var(--ink);text-decoration:none;margin-left:22px;font:12px Arial;letter-spacing:1px}
+.hero{min-height:530px;padding:90px 8%;display:flex;align-items:center;background:linear-gradient(90deg,rgba(28,24,20,.68),rgba(28,24,20,.12)),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff}
+.hero div{max-width:560px}.eyebrow{letter-spacing:4px;text-transform:uppercase;font:11px Arial;color:#e5c99f}
+h1{font-size:clamp(42px,7vw,76px);font-weight:400;line-height:1.02;margin:18px 0}
+.hero p{font:16px/1.7 Arial;max-width:460px;color:#f2eee8}
+.btn{display:inline-block;margin-top:18px;padding:15px 25px;background:var(--gold);color:white;text-decoration:none;font:12px Arial;letter-spacing:1.5px}
+section{padding:75px 8%;text-align:center}.sub{font:12px Arial;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+h2{font-size:42px;font-weight:400;margin:12px 0 18px}.intro{max-width:650px;margin:0 auto;color:var(--muted);font:15px/1.8 Arial}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px;text-align:left}
+.card{background:var(--cream);padding:30px}.card h3{font-size:23px;font-weight:400}.card p{font:14px/1.7 Arial;color:var(--muted)}
+.about{background:var(--cream)}.contact{background:#29251f;color:#fff}.contact p{color:#e3ddd4}
+footer{padding:22px;text-align:center;font:12px Arial;color:#8b8378}
+@media(max-width:700px){header{padding:18px 5%;flex-wrap:wrap;gap:14px}nav{width:100%;display:flex;gap:14px;flex-wrap:wrap}nav a{margin:0}.hero{min-height:490px;padding:65px 7%}.cards{grid-template-columns:1fr}section{padding:58px 7%}h2{font-size:34px}}
+</style>
+</head>
+<body>
+<header><div class="logo">LUMIÈRE <span>✦</span></div><nav><a href="#services">SERVICES</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav></header>
+<main>
+<div class="hero"><div><div class="eyebrow">Beauty • Style • Confidence</div><h1>Your beauty,<br>beautifully elevated.</h1><p>A calm, welcoming salon experience with thoughtful styling, expert care and a touch of everyday luxury.</p><a class="btn" href="#contact">ENQUIRE NOW</a></div></div>
+<section id="services"><div class="sub">Our services</div><h2>A little time for you</h2><p class="intro">A sample service showcase for a modern salon. Final services, prices and booking details would be customised for the actual business.</p>
+<div class="cards"><article class="card"><h3>Hair Studio</h3><p>Haircuts, styling, blow-dry and colour services tailored to your personal style.</p></article><article class="card"><h3>Skin & Glow</h3><p>Refreshing facials and beauty treatments designed around your preferences.</p></article><article class="card"><h3>Bridal & Events</h3><p>Special-occasion styling and makeup concepts for memorable moments.</p></article></div></section>
+<section class="about" id="about"><div class="sub">The experience</div><h2>Feel good. Look radiant.</h2><p class="intro">A clean, elegant online presence helps customers discover a salon, explore its services and get in touch with confidence. This is a fictional website concept created by ApexAura.</p></section>
+<section class="contact" id="contact"><div class="sub">Get in touch</div><h2>We'd love to welcome you.</h2><p class="intro">Replace this section with the real salon's approved address, phone number, opening hours and booking link before launch.</p><a class="btn" href="mailto:hello@example.com">CONTACT PLACEHOLDER</a></section>
+</main>
+<footer>© Lumière Salon — Fictional sample concept by ApexAura. Not a real salon.</footer>
+</body></html>
